@@ -1,0 +1,9 @@
+{
+  "name": "biscoitinhosdadea-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prepare:web": "bash scripts/prepare-web.sh",
+    "deploy": "npm run prepare:web && firebase deploy --only hosting"
+  }
+}
